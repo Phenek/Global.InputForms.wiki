@@ -55,12 +55,12 @@ CheckButon is a button and inherite from Icheckable interface!
 
 | Property               | Description                                                                       |
 |------------------------|-----------------------------------------------------------------------------------|
-| Color                  | The Unchecked color charactere                                                    |
-| BackgroundColor        | The Unchecked background color of the icon                                        |
-| BorderColor            | The Unchecked BorderColor of the icon                                             |
+| Color                  | The unchecked color charactere                                                    |
+| BackgroundColor        | The unchecked background color of the icon                                        |
+| BorderColor            | The unchecked BorderColor of the icon                                             |
 | CheckedColor           | The checked color charactere                                                      |
 | CheckedBackgroundColor | The checked background color of the icon                                          |
-| CheckedBorderColor     | The Unchecked BorderColor of the icon                                             |
+| CheckedBorderColor     | The checked BorderColor of the icon                                             |
 | CornerRadius           | The Icon corner radius                                                            |
 | Text                   | The button text                                                                   |
 | ++button Properties    | Height, Width, Command, etc..                                                     |
