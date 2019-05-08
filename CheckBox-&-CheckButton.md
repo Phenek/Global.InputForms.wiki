@@ -1,5 +1,5 @@
  
-## Icheckable: CheckButton & CheckBox With CheckTemplate
+## Icheckable: CheckButton & CheckBox
 
 | Property             | Description                                                                 |
 |----------------------|-----------------------------------------------------------------------------|
