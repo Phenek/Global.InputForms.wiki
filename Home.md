@@ -28,24 +28,16 @@ This calls should be made after the `Xamarin.Forms.Forms.Init()` method call. It
 Once the NuGet package has been added and the initialization method called inside each application, the InputForms APIs can be used in the common PCL or Shared Project code.
 
 ## Icheckable: CheckButton & CheckBox With CheckTemplate
-
-<p>Here the samples about <a href="https://github.com/Phenek/Global.InputForms/blob/master/Sample/SampleApp/Views/CheckForms.xaml">checkbox and checkButton</a> </p>
-<p>Here the wiki about <a href="https://github.com/Phenek/Global.InputForms/wiki/CheckBox-&-CheckButton">Checkbox and CheckButtons</a> </p>
+<p>Here <a href="https://github.com/Phenek/Global.InputForms/blob/master/Sample/SampleApp/Views/CheckForms.xaml">samples</a> and <a href="https://github.com/Phenek/Global.InputForms/wiki/CheckBox-&-CheckButton">wiki</a> about checkBox and CheckButton </p>
 
 ## CheckGroup:
-
-<p>Here the samples about <a href="https://github.com/Phenek/Global.InputForms/blob/master/Sample/SampleApp/Views/CheckGroupPage.xaml">CheckGroup</a> </p>
-<p>Here the wiki about <a href="https://github.com/Phenek/Global.InputForms/WikiCheckBox&CheckButton">CheckGroup</a> </p>
+<p>Here <a href="https://github.com/Phenek/Global.InputForms/blob/master/Sample/SampleApp/Views/CheckGroupPage.xaml">samples</a> and <a href="https://github.com/Phenek/Global.InputForms/wiki/CheckGroup">wiki</a> about CheckGroup</p>
 
 ## RadioGroup:
-
-<p>Here the samples about <a href="https://github.com/Phenek/Global.InputForms/blob/master/Sample/SampleApp/Views/RadioGroupPage.xaml">RadioGroup</a> </p>
-<p>Here the wiki about <a href="https://github.com/Phenek/Global.InputForms/Wiki/RadioGroup">RadioGroup</a> </p>
+<p>Here <a href="https://github.com/Phenek/Global.InputForms/blob/master/Sample/SampleApp/Views/RadioGroupPage.xaml">samples</a> and <a href="https://github.com/Phenek/Global.InputForms/wiki/CheckGroup">wiki</a> about RadioGroup</p>
 
 ## RateGroup:
-
-<p>Here the samples about <a href="https://github.com/Phenek/Global.InputForms/blob/master/Sample/SampleApp/Views/RateGroupPage.xaml">RateGroup</a> </p>
-<p>Here the wiki about <a href="https://github.com/Phenek/Global.InputForms/Wiki/RateGroup">RateGroup</a> </p>
+<p>Here <a href="https://github.com/Phenek/Global.InputForms/blob/master/Sample/SampleApp/Views/RateGroupPage.xaml">samples</a> and <a href="https://github.com/Phenek/Global.InputForms/wiki/CheckGroup">wiki</a> about RateGroup</p>
 
 ## License
 The MIT License (MIT) see [License file](LICENSE)
