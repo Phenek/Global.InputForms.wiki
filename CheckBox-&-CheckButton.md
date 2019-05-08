@@ -37,16 +37,17 @@ CheckBox are hightlty customisable and inherite from Icheckable interface!
 | ++label Properties     | Textcolor, FontFamily, FontAttributes, FontSize, etc..                            |
 
 <h4>SAMPLE:</h4>
+
 ```xaml
-<StackLayout >
-        <global:CheckBox Checked="true" Text="Check it!"
-            CheckType="Check" IconSize="20"
-            BackgroundColor="Transparent"
-            BorderColor="Gray"
-            CheckedBackgroundColor="Transparent"
-            CheckedBorderColor="Teal"
-            CheckedColor="Teal" />
- </StackLayout>
+        <StackLayout >
+                <global:CheckBox Checked="true" Text="Check it!"
+                    CheckType="Check" IconSize="20"
+                    BackgroundColor="Transparent"
+                    BorderColor="Gray"
+                    CheckedBackgroundColor="Transparent"
+                    CheckedBorderColor="Teal"
+                    CheckedColor="Teal" />
+        </StackLayout>
 ```
 
 ## CheckButton
@@ -65,6 +66,7 @@ CheckButon is a button and inherite from Icheckable interface!
 | ++button Properties    | Height, Width, Command, etc..                                                     |
 
 <h4>SAMPLE:</h4>
+
 ```xaml
 <StackLayout >
     <global:CheckButton Text="Hop!"
