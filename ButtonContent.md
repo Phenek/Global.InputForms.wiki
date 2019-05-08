@@ -35,7 +35,7 @@ ButtonContent is a Grid superposing a Button, a Loader, and a Content.
             HighlightTextColor="Teal"/>
 ```
 
-<h4> Simple Button without content </h4>
+<h4> Simple Button with content </h4>
 
 ```xaml
 <!-- Simple Button with content -->
@@ -44,7 +44,7 @@ ButtonContent is a Grid superposing a Button, a Loader, and a Content.
             HighlightBackgroundColor="LightGray">
             <StackLayout Orientation="Horizontal" Margin="10">
                  <Frame Padding="0" HasShadow="false"
-                        BackgroundColor="Gray"
+                        BackgroundColor="Maroon"
                         CornerRadius="25"
                         HeightRequest="50"
                         WidthRequest="50" VerticalOptions="Center">
@@ -53,7 +53,7 @@ ButtonContent is a Grid superposing a Button, a Loader, and a Content.
                         VerticalOptions="FillAndExpand" HorizontalOptions="FillAndExpand"
                         FontSize="Medium" FontFamily="Bold"
                         HorizontalTextAlignment="Center" VerticalTextAlignment="Center" />
-                 <Label Margin="25,0,0,0" Text=">" ScaleY="2" TextColor="LightBlue" FontSize="40"
+                 <Label Margin="25,0,0,0" Text=">" ScaleY="2" TextColor="Navy" FontSize="40"
                         HorizontalOptions="End"
                         VerticalOptions="FillAndExpand" />
                  </StackLayout>
