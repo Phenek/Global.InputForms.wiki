@@ -1,5 +1,5 @@
  
-## Icheckable: CheckButton & CheckBox
+## Icheckable: CheckButton & CheckContent
 
 | Property             | Description                                                                 |
 |----------------------|-----------------------------------------------------------------------------|
@@ -12,8 +12,8 @@
 | Clicked Event        | Occurs when the control is clicked.                                         |
 | DisableCheckOnClick  | The DisableCheckOnClick property                                            |
 
-## CheckBox
-CheckBox are hightlty customisable and inherite from Icheckable interface!
+## CheckContent
+CheckContent are hightlty customisable and inherite from Icheckable interface!
 
 | Property               | Description                                                                       |
 |------------------------|-----------------------------------------------------------------------------------|
@@ -34,13 +34,12 @@ CheckBox are hightlty customisable and inherite from Icheckable interface!
 | CheckedBackgroundColor | The checked background color of the icon                                          |
 | CheckedBorderColor     | The Unchecked BorderColor of the icon                                             |
 | Text                   | The label text                                                                    |
-| ++label Properties     | Textcolor, FontFamily, FontAttributes, FontSize, etc..                            |
 
 <h4>SAMPLE:</h4>
 
 ```xaml
         <StackLayout >
-                <global:CheckBox Checked="true" Text="Check it!"
+                <global:CheckContent Checked="true" Text="Check it!"
                     CheckType="Check" IconSize="20"
                     BackgroundColor="Transparent"
                     BorderColor="Gray"
